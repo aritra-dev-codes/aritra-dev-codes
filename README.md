@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Aritra Singha 👋
 
-<!--
-**aritra-dev-codes/aritra-dev-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | Hackathon Enthusiast
 
-Here are some ideas to get you started:
+I'm an aspiring developer interested in building useful technology, solving real-world problems, and learning through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🚀 Participated in an All-India Buildathon.
+- 💻 Interested in software and web development.
+- 🌱 Continuously learning and improving my development skills.
+- 🤝 Interested in collaborating on innovative projects.
+
+### 🛠️ Technologies & Tools
+*To be updated with my actual skills.*
+
+### 🏆 Projects
+*My Buildathon project and other projects will be showcased here.*
+
+### 📫 Connect With Me
+- GitHub: [My GitHub Profile](https://github.com/USERNAME)
+- LinkedIn: Coming soon
+
+---
+
+⭐ Thanks for visiting my profile!
+
